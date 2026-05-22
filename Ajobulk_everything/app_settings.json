@@ -1,0 +1,19 @@
+{
+  "quick_links": [
+    {
+      "stock_id": "3",
+      "stock_name": "yam",
+      "org_name": "Carawomen Cooperative"
+    },
+    {
+      "stock_id": "4",
+      "stock_name": "Water",
+      "org_name": "Carawomen Cooperative"
+    },
+    {
+      "stock_id": "2",
+      "stock_name": "Rice",
+      "org_name": "ORILE WOMEN"
+    }
+  ]
+}
